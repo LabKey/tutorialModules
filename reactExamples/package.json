@@ -12,10 +12,10 @@
     "test": "cross-env NODE_ENV=test jest"
   },
   "dependencies": {
-    "@labkey/components": "7.74.0"
+    "@labkey/components": "7.80.1-fb-package-updates-12-8.2"
   },
   "devDependencies": {
-    "@labkey/build": "10.1.4",
+    "@labkey/build": "10.1.6-fb-package-updates-12-8.1",
     "@types/jest": "30.0.0",
     "@types/react": "18.3.31",
     "jest": "30.5.2",
